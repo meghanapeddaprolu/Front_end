@@ -4,40 +4,50 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Add Movie</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
-  <header>
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="addMovie.html">Add Movie</a>
-      <a href="viewMovie.html">View Movie</a>
-      <a href="rentMovie.html">Rent Movie</a>
-      <a href="returnMovie.html">Return Movie</a>
-      <a href="searchMovie.html">Search Movie</a>
-    </nav>
-  </header>
-  <body>
-    <h1>Add Movie</h1>
-    <div>
-      <label for="Movie Title">Movie Title</label>
-      <input type="text" placeholder="Movie Title" />
-    </div>
-    <div>
-      <label for="Genre">Genre</label>
-      <input type="text" placeholder="--select Genre--" />
-    </div>
-    <div>
-      <label for="Year">Year</label>
-      <input type="number" placeholder="Enter Release Year" />
-    </div>
-    <div>
-      <label for="Movie ID">Movie ID</label>
-      <input type="text" placeholder="Enter Unique ID" />
-    </div>
-    <div>
-      <label for="Rating">Rating</label>
-      <input type="number" placeholder="Rating" />
-    </div>
 
-    <button>ADD MOVIE</button>
+  <body>
+    <header>
+      <nav class="navbar">
+        <fieldset class="fieldset">
+          <section>
+            <a href="main.html">Home</a>
+          </section>
+          <section><a href="addMovie.html">Add Movie</a></section>
+          <section><a href="viewMovie.html">View Movie</a></section>
+          <section><a href="rentMovie.html">Rent Movie</a></section>
+          <section><a href="returnMovie.html">Return Movie</a></section>
+          <section><a href="searchMovie.html">Search Movie</a></section>
+        </fieldset>
+      </nav>
+    </header>
+    <section class="addmovie">
+      <form>
+        <h1>Add Movie</h1>
+        <div>
+          <label for="Movie_Title">Movie Title</label>
+          <input id="Movie_Title" type="text" placeholder="Movie Title" />
+        </div>
+        <div>
+          <label for="Genre">Genre</label>
+          <input id="Genre" type="text" placeholder="--select Genre--" />
+        </div>
+        <div>
+          <label for="Year">Year</label>
+          <input id="Year" type="number" placeholder="Enter Release Year" />
+        </div>
+        <div>
+          <label for="Movie ID">Movie ID</label>
+          <input id="Movie ID" type="text" placeholder="Enter Unique ID" />
+        </div>
+        <div>
+          <label for="Rating">Rating</label>
+          <input id="Rating" type="number" placeholder="Rating" />
+        </div>
+
+        <button type="submit">ADD MOVIE</button>
+      </form>
+    </section>
   </body>
 </html>

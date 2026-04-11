@@ -1,0 +1,68 @@
+body{
+background-color:#121212;
+
+}
+.main_heading{
+    color:white;
+    margin-left: 20px;
+}
+.side_heading{
+    color:white;
+    opacity: 0.7;
+    margin-left: 20px;
+}
+.logout_button{
+    background-color: red;
+    color:antiquewhite;
+    border-color: red;
+    border-radius: 4px;
+    border: none;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 8px 15px;
+    cursor: pointer
+}
+
+.fieldset{
+    
+  width: 200px;
+  padding: 20px;
+  border: 2px solid white;
+  border-color: rgb(58, 53, 53);
+  height: 100vh;
+  border: 2px solid rgb(58, 53, 53);
+}
+
+legend{
+    color:white;
+    opacity: 0.7;
+}
+.navbar a {
+    color:white;
+    opacity: 0.7;
+    font-size: x-large;
+    text-decoration: none;
+    
+}
+form {
+    background-color: #1e1e1e;
+    padding: 30px;
+    border-radius: 10px;
+    width: 350px;
+    color: white;
+}
+
+.addmovie{
+     margin-left: 250px;   /* push content away from sidebar */
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+
+
+
+
+
